@@ -22,29 +22,6 @@ layout: default
     </div>
   </section>
 
-  <section class="home-section home-works-section" aria-labelledby="home-works-title">
-    <div class="home-section-heading">
-      <div>
-        <h2 id="home-works-title">Selected Works</h2>
-      </div>
-      <a class="home-section-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">↗</span></a>
-    </div>
-
-    <div class="home-post-list">
-    {% for post in site.posts %}
-      <article class="post-card">
-        <div class="post-thumbnail" aria-hidden="true">
-          {{ post.excerpt }}
-        </div>
-        <div class="post-info">
-          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-          <a class="post-read-more" href="{{ post.url | relative_url }}">Explore this work <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-    {% endfor %}
-    </div>
-  </section>
-
   <section class="home-section home-connect-section" aria-labelledby="home-connect-title">
     <div class="home-section-heading">
       <div>
@@ -124,5 +101,28 @@ layout: default
     <span class="connect-description">Research laboratory</span>
   </a>
 </nav>
+  </section>
+
+  <section class="home-section home-works-section" aria-labelledby="home-works-title">
+    <div class="home-section-heading">
+      <div>
+        <h2 id="home-works-title">Selected Works</h2>
+      </div>
+      <a class="home-section-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <div class="home-post-list">
+    {% for post in site.posts %}
+      <article class="post-card">
+        <div class="post-thumbnail" aria-hidden="true">
+          {{ post.excerpt }}
+        </div>
+        <div class="post-info">
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          <a class="post-read-more" href="{{ post.url | relative_url }}">Explore this work <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    {% endfor %}
+    </div>
   </section>
 </div>

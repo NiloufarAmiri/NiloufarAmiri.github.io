@@ -96,6 +96,20 @@ layout: default
     <span class="connect-description">Research network</span>
   </a>
 
+  <a class="connect-link" href="https://www.youtube.com/channel/UCO_2aiJAjXGp0D9p9nWRaXA" target="_blank" rel="noopener noreferrer" aria-label="YouTube, opens in a new tab">
+    <span class="connect-top">
+      <span class="connect-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+          <rect x="2.5" y="5" width="19" height="14" rx="4"/>
+          <path d="m10 9 5 3-5 3V9Z"/>
+        </svg>
+      </span>
+      <span class="connect-arrow" aria-hidden="true">↗</span>
+    </span>
+    <span class="connect-name">YouTube</span>
+    <span class="connect-description">Research videos &amp; demonstrations</span>
+  </a>
+
   <a class="connect-link" href="https://www.torontomu.ca/rmal" target="_blank" rel="noopener noreferrer" aria-label="RMAL Website, opens in a new tab">
     <span class="connect-top">
       <span class="connect-icon" aria-hidden="true">

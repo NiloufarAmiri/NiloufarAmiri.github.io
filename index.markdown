@@ -86,20 +86,6 @@ layout: default
     <span class="connect-name">YouTube</span>
     <span class="connect-description">Research videos &amp; demonstrations</span>
   </a>
-
-  <a class="connect-link" href="https://www.torontomu.ca/rmal" target="_blank" rel="noopener noreferrer" aria-label="RMAL Website, opens in a new tab">
-    <span class="connect-top">
-      <span class="connect-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-          <rect x="4" y="7" width="16" height="13" rx="3"/>
-          <path d="M12 3v4M10 3h4M8 12h.01M16 12h.01M8 16c2.2 1.3 5.8 1.3 8 0M2 11v5M22 11v5"/>
-        </svg>
-      </span>
-      <span class="connect-arrow" aria-hidden="true">↗</span>
-    </span>
-    <span class="connect-name">RMAL Website</span>
-    <span class="connect-description">Research laboratory</span>
-  </a>
 </nav>
   </section>
 
